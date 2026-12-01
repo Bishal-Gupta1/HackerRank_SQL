@@ -1,6 +1,6 @@
 # HackerRank SQL Solutions
 
-SQL challenge solutions from the exported HackerRank account data, organized by HackerRank SQL subdomain.
+SQL challenge solutions from HackerRank.
 
 ## Solutions
 

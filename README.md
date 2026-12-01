@@ -84,18 +84,8 @@ SQL challenge solutions from the exported HackerRank account data, organized by 
 |---:|---|---|---|
 
 ---
-## Submission selection
 
-- **55 unique SQL challenges** found across **91 SQL submissions** in the supplied export.
-- Each challenge uses the last full-score (100%) submission encountered in the export. The export contains no submission timestamps, so this is the last accepted entry in export order, not a verifiable chronological latest submission.
-- SQL dialects are preserved as submitted: MySQL, Oracle, and T-SQL (SQL Server). Check the dialect comment at the top of each file.
-- Difficulty ratings were not present in the supplied submission export, so they are intentionally not guessed.
-- The Alternative Queries folder is retained to match HackerRank’s SQL subdomain structure; no accepted submissions for that subdomain were present in this export.
 
 ## Resources
 
 - [HackerRank SQL Practice](https://www.hackerrank.com/domains/sql)
-
-## About
-
-This repository contains accepted SQL solutions recovered from the supplied HackerRank data export. The SQL statements are kept in their original dialect and wording, with a short provenance header added to each file.

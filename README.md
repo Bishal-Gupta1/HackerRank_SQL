@@ -37,7 +37,7 @@ SQL challenge solutions from HackerRank.
 | 22 | The PADS | [The PADS.sql](./Advanced%20Select/The%20PADS.sql) |
 | 23 | Occupations | [Occupations.sql](./Advanced%20Select/Occupations.sql) |
 | 24 | Binary Tree Nodes | [Binary Tree Nodes.sql](./Advanced%20Select/Binary%20Tree%20Nodes.sql) |
-| 25 | New Companies | [New Companies.sql](./Advanced%20Join/New%20Companies.sql) |
+| 25 | New Companies | [New Companies.sql](./Advanced%20Select/New%20Companies.sql) |
 
 ### 🟣 Aggregation
 
@@ -68,11 +68,11 @@ SQL challenge solutions from HackerRank.
 | 43 | Population Census | [Population Census.sql](./Basic%20Join/Population%20Census.sql) |
 | 44 | African Cities | [African Cities.sql](./Basic%20Join/African%20Cities.sql) |
 | 45 | Average Population of Each Continent | [Average Population of Each Continent.sql](./Basic%20Join/Average%20Population%20of%20Each%20Continent.sql) |
-| 46 | The Report | [The Report.sql](./Advanced%20Join/The%20Report.sql) |
-| 47 | Top Competitors | [Top Competitors.sql](./Advanced%20Join/Top%20Competitors.sql) |
-| 48 | Ollivander's Inventory | [Ollivander's Inventory.sql](./Advanced%20Join/Ollivander%27s%20Inventory.sql) |
-| 49 | Challenges | [Challenges.sql](./Advanced%20Join/Challenges.sql) |
-| 50 | Contest Leaderboard | [Contest Leaderboard.sql](./Advanced%20Join/Contest%20Leaderboard.sql) |
+| 46 | The Report | [The Report.sql](./Basic%20Join/The%20Report.sql) |
+| 47 | Top Competitors | [Top Competitors.sql](./Basic%20Join/Top%20Competitors.sql) |
+| 48 | Ollivander's Inventory | [Ollivander's Inventory.sql](./Basic%20Join/Ollivander%27s%20Inventory.sql) |
+| 49 | Challenges | [Challenges.sql](./Basic%20Join/Challenges.sql) |
+| 50 | Contest Leaderboard | [Contest Leaderboard.sql](./Basic%20Join/Contest%20Leaderboard.sql) |
 
 ### 🔴 Advanced Join
 
@@ -81,16 +81,16 @@ SQL challenge solutions from HackerRank.
 | 51 | Placements | [Placements.sql](./Advanced%20Join/Placements.sql) |
 | 52 | Symmetric Pairs | [Symmetric Pairs.sql](./Advanced%20Join/Symmetric%20Pairs.sql) |
 | 53 | Interviews | [Interviews.sql](./Advanced%20Join/Interviews.sql) |
-| 54 | SQL Project Planning | [SQL Project Planning.sql](./SQL%20Project%20Planning.sql) |
-| 55 | 15 Days of Learning SQL | [15 Days of Learning SQL.sql](./15%20Days%20of%20Learning%20SQL.sql) |
+| 54 | SQL Project Planning | [SQL Project Planning.sql](./Advanced%20Join/SQL%20Project%20Planning.sql) |
+| 55 | 15 Days of Learning SQL | [15 Days of Learning SQL.sql](./Advanced%20Join/15%20Days%20of%20Learning%20SQL.sql) |
 
 ### ⚫ Alternative Queries
 
 | # | Problem | Solution |
 |---:|---|---|
-| 56 | Draw The Triangle 1 | [Draw The Triangle 1.sql](./Aggregation/Draw%20The%20Triangle%201.sql) |
-| 57 | Draw The Triangle 2 | [Draw The Triangle 2.sql](./Aggregation/Draw%20The%20Triangle%202.sql) |
-| 58 | Print Prime Numbers | [Print Prime Numbers.sql](./Aggregation/Print%20Prime%20Numbers.sql) |
+| 56 | Draw The Triangle 1 | [Draw The Triangle 1.sql](./Alternative%20Queries/Draw%20The%20Triangle%201.sql) |
+| 57 | Draw The Triangle 2 | [Draw The Triangle 2.sql](./Alternative%20Queries/Draw%20The%20Triangle%202.sql) |
+| 58 | Print Prime Numbers | [Print Prime Numbers.sql](./Alternative%20Queries/Print%20Prime%20Numbers.sql) |
 
 ---
 
